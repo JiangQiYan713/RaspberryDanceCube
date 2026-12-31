@@ -1,0 +1,10 @@
+#ifndef USB_DESCRIPTORS_H
+#define USB_DESCRIPTORS_H
+
+#ifndef FW_VERSION_MAJOR
+#define FW_VERSION_MAJOR 0
+#define FW_VERSION_MINOR 0
+#define FW_VERSION_PATCH 0
+#endif
+
+#endif
