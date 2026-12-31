@@ -10,13 +10,14 @@
 | 游戏本体（Godot 4）：JSON 谱面、MP3 音乐、判定、长按 | `game/` | 计划中 |
 | 在线更新程序：GitHub Releases、校验、回滚、固件自动刷写 | `updater/` | 计划中 |
 | Debian 13 系统配置：开机直接进游戏、只读系统 | `system/` | 计划中 |
+| Windows 10 测试部署：免安装压缩包，前期在普通电脑上测试 | `system/windows/` | 计划中 |
 | 文档 | [`docs/`](docs/) | 进行中 |
 
 ## 硬件
 
 - 6 × LG-JT02 光电传感器（开集电极输出，挡住光路时输出高电平）
 - Raspberry Pi Pico H（RP2040），通过 USB 接主机，同时由 USB 供电
-- 主机：x86 迷你主机，运行 Debian 13
+- 主机：x86 迷你主机，正式环境运行 Debian 13；前期测试可以用 Windows 10 电脑
 - 显示器、外框和按键结构，用排插供电
 
 ## 文档
